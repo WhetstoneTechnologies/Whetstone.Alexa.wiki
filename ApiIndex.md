@@ -1,0 +1,68 @@
+# References
+
+## [Whetstone.Alexa](Whetstone.Alexa)
+
+- [`AlexaErrorAttributes`](Whetstone.Alexa#alexaerrorattributes)
+- [`AlexaImageAttributes`](Whetstone.Alexa#alexaimageattributes)
+- [`AlexaRequest`](Whetstone.Alexa#alexarequest)
+- [`AlexaResponse`](Whetstone.Alexa#alexaresponse)
+- [`AlexaResponseAttributes`](Whetstone.Alexa#alexaresponseattributes)
+- [`AlexaSession`](Whetstone.Alexa#alexasession)
+- [`AlexaSessionAttributes`](Whetstone.Alexa#alexasessionattributes)
+- [`ApplicationAttributes`](Whetstone.Alexa#applicationattributes)
+- [`BuiltInIntents`](Whetstone.Alexa#builtinintents)
+- [`CardAttributes`](Whetstone.Alexa#cardattributes)
+- [`CardBuilder`](Whetstone.Alexa#cardbuilder)
+- [`CardType`](Whetstone.Alexa#cardtype)
+- [`ContextAttributes`](Whetstone.Alexa#contextattributes)
+- [`DeviceAttributes`](Whetstone.Alexa#deviceattributes)
+- [`IntentAttributes`](Whetstone.Alexa#intentattributes)
+- [`IntentModel`](Whetstone.Alexa#intentmodel)
+- [`InteractionModel`](Whetstone.Alexa#interactionmodel)
+- [`LanguageModel`](Whetstone.Alexa#languagemodel)
+- [`OutputSpeechAttributes`](Whetstone.Alexa#outputspeechattributes)
+- [`OutputSpeechType`](Whetstone.Alexa#outputspeechtype)
+- [`PermissionAttributes`](Whetstone.Alexa#permissionattributes)
+- [`RepromptAttributes`](Whetstone.Alexa#repromptattributes)
+- [`RequestAttributes`](Whetstone.Alexa#requestattributes)
+- [`RequestType`](Whetstone.Alexa#requesttype)
+- [`SlotAttributes`](Whetstone.Alexa#slotattributes)
+- [`SlotEntry`](Whetstone.Alexa#slotentry)
+- [`SlotModel`](Whetstone.Alexa#slotmodel)
+- [`SlotTypeModel`](Whetstone.Alexa#slottypemodel)
+- [`SlotValueItem`](Whetstone.Alexa#slotvalueitem)
+- [`SystemAttributes`](Whetstone.Alexa#systemattributes)
+- [`UserAttributes`](Whetstone.Alexa#userattributes)
+- [`ViewportAttributes`](Whetstone.Alexa#viewportattributes)
+- [`ViewportExperienceAttributes`](Whetstone.Alexa#viewportexperienceattributes)
+- [`ViewportShape`](Whetstone.Alexa#viewportshape)
+
+## [Whetstone.Alexa.Audio](Whetstone.Alexa.Audio)
+
+- [`AudioRequestAttributes`](Whetstone.Alexa.Audio#audiorequestattributes)
+- [`PlayerActivityEnum`](Whetstone.Alexa.Audio#playeractivityenum)
+
+## [Whetstone.Alexa.CanFulfill](Whetstone.Alexa.CanFulfill)
+
+- [`CanFulfillEnum`](Whetstone.Alexa.CanFulfill#canfulfillenum)
+- [`CanFulfillResponseAttributes`](Whetstone.Alexa.CanFulfill#canfulfillresponseattributes)
+- [`CanFulfillSlotResponse`](Whetstone.Alexa.CanFulfill#canfulfillslotresponse)
+
+## [Whetstone.Alexa.Security](Whetstone.Alexa.Security)
+
+- [`AlexaSecurityErrorResponse`](Whetstone.Alexa.Security#alexasecurityerrorresponse)
+- [`AlexaSecurityException`](Whetstone.Alexa.Security#alexasecurityexception)
+- [`AlexaSecurityInfo`](Whetstone.Alexa.Security#alexasecurityinfo)
+- [`AlexaUserDataManager`](Whetstone.Alexa.Security#alexauserdatamanager)
+- [`AlexaUserFullAddress`](Whetstone.Alexa.Security#alexauserfulladdress)
+- [`AlexaUserPhoneNumber`](Whetstone.Alexa.Security#alexauserphonenumber)
+- [`AlexaUserPostalCode`](Whetstone.Alexa.Security#alexauserpostalcode)
+- [`PersonalDataType`](Whetstone.Alexa.Security#personaldatatype)
+
+## [Whetstone.Alexa.Serialization](Whetstone.Alexa.Serialization)
+
+- [`CanFulfillSlotResponseConverter`](Whetstone.Alexa.Serialization#canfulfillslotresponseconverter)
+- [`JsonEnumConverter<T>`](Whetstone.Alexa.Serialization#jsonenumconvertert)
+- [`SerializationExtensions`](Whetstone.Alexa.Serialization#serializationextensions)
+- [`SlotConverter`](Whetstone.Alexa.Serialization#slotconverter)
+
